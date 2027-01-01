@@ -2,7 +2,7 @@ Package: scwbFastMNN
 Type: Package
 Title: Fast Mutual Nearest Neighbour Correction for scworkbench
 Version: 0.1.0
-Authors@R: person("Pilot", "Reviewer", email = "maintainer@example.org", role = c("aut", "cre"))
+Authors@R: person("Hendrik", "de Weerd", role = c("aut", "cre"), email = "dirkdeweerd.work@gmail.com")
 Description: Runs batchelor fast mutual nearest neighbour batch correction on
     normalized RNA expression. Publishes corrected cell coordinates and merge
     diagnostics through scworkbench operation contracts.
