@@ -1,5 +1,8 @@
 # scwbFastMNN
 
+[Start here with scwbClient](https://github.com/scworkbench/scwbClient/blob/candidate/release-01/START-HERE.md) · Open a synthetic investigation and compare two analyses.
+
+
 `scwbFastMNN` adds one operation, `scwbfastmnn::fast_mnn`, to scworkbench. It runs `batchelor::fastMNN` on log-normalized gene expression and publishes a corrected cell embedding and a merge diagnostic table. The installed runner uses `scwbBioc` for validated matrix I/O and temporary `SingleCellExperiment` conversion. `scwbSDK` is required only for authoring and regenerating the manifest.
 
 ## Install and run
